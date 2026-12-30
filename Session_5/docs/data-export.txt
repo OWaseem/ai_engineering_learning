@@ -1,0 +1,7 @@
+Exporting your data
+
+Workspace admins can export all projects from Settings > Data > Export. Choose CSV for spreadsheets or JSON for a full copy including comments and history. Large exports are prepared in the background and emailed as a download link that expires after 7 days.
+
+Exports include files uploaded in the last 2 years. Older files must be downloaded one by one.
+
+After you cancel, your data stays available for export for 30 days, then it is deleted permanently.
