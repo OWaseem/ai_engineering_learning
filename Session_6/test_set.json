@@ -1,0 +1,14 @@
+[
+  {"question": "I was charged twice for one invoice. Can I get my money back?", "source": "refunds.txt", "expected": "Yes, duplicate charges are refunded in full, usually within 5 business days."},
+  {"question": "Can I get a refund for the rest of the month on my monthly plan?", "source": "refunds.txt", "expected": "No, monthly plans are never refunded for a partial month."},
+  {"question": "Who has to approve a $700 refund?", "source": "refunds.txt", "expected": "A billing manager."},
+  {"question": "When is chat support open on Saturdays?", "source": "support-hours.txt", "expected": "10am to 4pm Eastern Time."},
+  {"question": "Can I phone support if I'm on the Team plan?", "source": "support-hours.txt", "expected": "No, phone support is only on the Business plan."},
+  {"question": "How long does a password reset link work?", "source": "password-reset.txt", "expected": "30 minutes."},
+  {"question": "My company signs in with SSO. Can you reset my password?", "source": "password-reset.txt", "expected": "No, contact your own IT team."},
+  {"question": "How much does the Team plan cost?", "source": "pricing.txt", "expected": "$29 per user per month."},
+  {"question": "Is there a discount for nonprofits?", "source": "pricing.txt", "expected": "Yes, 30% off the Team plan after verification."},
+  {"question": "How long is the export download link valid?", "source": "data-export.txt", "expected": "7 days."},
+  {"question": "Do you offer a student discount?", "source": null, "expected": "I don't know based on these documents."},
+  {"question": "Can I pay with PayPal?", "source": null, "expected": "I don't know based on these documents."}
+]
